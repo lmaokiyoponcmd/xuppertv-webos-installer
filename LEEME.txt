@@ -1,0 +1,53 @@
+﻿XuperTV para LG webOS - instalador (2.2.45)
+
+QUE HACER
+  1. Conecta el ordenador y la TV a la MISMA red WiFi.
+  2. En la TV, abre la app "Developer Mode" de LG (si no la tienes,
+     instalala desde LG Content Store). Activa el modo, espera el
+     reinicio y apunta la IP y la clave que muestra.
+  3. Doble clic en INSTALAR-XUPERTV.bat
+  4. Escribe la IP cuando te la pida.
+  5. Escribe la clave de la TV UNA vez (no se ve al escribir). En ese PC,
+     el instalador la recuerda cifrada para las próximas actualizaciones.
+     Si tu TV tiene "KEY SERVER" en ON no pasa nada: el instalador
+     usa la llave de la TV y lo indica en pantalla.
+  6. Espera a que diga "LISTO". La app se abre sola en la TV.
+
+GUIA CON DIBUJOS
+  Abre guia-instalacion.html con doble clic (funciona sin internet).
+
+SI INSTALAS DESDE EL CELULAR (webOS Dev Manager / app de la TV)
+  Tambien puedes instalar el archivo .ipk desde el celular. En ese caso el
+  instalador de Windows no participa y la TV puede no reconocer el servicio
+  hasta reiniciarse:
+    1. Instala el .ipk desde el celular.
+    2. Desenchufa la TV de la corriente 30 segundos (no basta con apagarla).
+    3. Enchufala y abre XuperTV.
+  Si la app dice "el servicio no arrancó" o el diagnostico solo muestra
+  "DNS seguro sin datos", "Codec: No confirmado" y "Modo Fluido sin datos",
+  es exactamente eso: falta ese reinicio. Vuelve a abrir la app despues.
+  En paises donde el portal bloquea por region (portal100024) la app ahora
+  reintenta sola con sesiones de respaldo; si aun asi falla, prueba una VPN
+  en el router.
+
+SI ALGO FALLA
+  Mira el paso 5 de la guia. Casi siempre es:
+    - el PC y la TV no estan en la misma red,
+    - la IP cambio,
+    - o la clave caduco (el Modo Desarrollador dura 50 horas).
+
+  Si te sale "Bad configuration option: pubkeyacceptedalgorithms": estabas
+  usando un instalador viejo en un Windows con OpenSSH antiguo. Esta version
+  se adapta sola; extrae el ZIP completo en una carpeta limpia y repite.
+
+  Si la imagen de la app se sale de la pantalla, revisa en la TV
+  Ajustes - Imagen - Relacion de aspecto - Solo escaneo (Just Scan). Si sigue
+  igual, entra en la app a Ajustes - Diagnostico y manda una foto de esa
+  pantalla: la ultima linea indica el tamano de pantalla que la TV entrego.
+
+IMPORTANTE
+  No ejecutes el instalador desde dentro del ZIP: extrae la carpeta
+  completa primero. El archivo .ipk tiene que estar junto al .bat.
+
+Proyecto no oficial, sin relacion con XuperTV ni con LG.
+No incluye contenido audiovisual.
